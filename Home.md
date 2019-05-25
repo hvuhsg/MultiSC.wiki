@@ -1,6 +1,6 @@
 # Welcome to the MultiSC wiki!
 
-topics:  
+### topics:  
 * server  
   * **server config**  
   * **server protocols**
