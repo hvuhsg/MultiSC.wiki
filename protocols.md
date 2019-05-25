@@ -25,10 +25,10 @@ class Protocol:
         return self.name
 ```
 
-every function gets one argument query
+every function gets one argument query  
 query is an object that contain request values + state object
 
-state object is object that contain the connection state like protocol group and any value
+state object is object that contain the connection state like protocol group and any value  
 that the protocol insert to it
 
 protocol group is argument in the state object that save the current protocol group that the user can access
