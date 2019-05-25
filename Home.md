@@ -2,8 +2,8 @@
 
 ### topics:  
 * server  
-  * [**server config**](../wiki/server-config)  
-  * **server protocols**
+  * [**server config**](../wiki/config)  
+  * [**server protocols**](../wiki/protocols)  
   * **server monitoring**
   * **server quick setup**
   * **server workspace**
