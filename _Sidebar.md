@@ -1,3 +1,3 @@
-# test
+# index
 
 * [**home**](../wiki/home)
