@@ -4,7 +4,7 @@
 * server  
   * [**server config**](../wiki/config)  
   * [**server protocols**](../wiki/protocols)  
-  * **server monitoring**
+  * [**server monitoring**](../wiki/monitoring)
   * **server quick setup**
   * **server workspace**
   * **server security**
