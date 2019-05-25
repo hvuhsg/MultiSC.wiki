@@ -2,7 +2,7 @@
 
 ### topics:  
 * server  
-  * [**server config**](.../server-config)  
+  * [**server config**](../wiki/server-config)  
   * **server protocols**
   * **server monitoring**
   * **server quick setup**
