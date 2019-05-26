@@ -5,7 +5,7 @@
   * [**server config**](../wiki/config)  
   * [**server protocols**](../wiki/protocols)  
   * [**server monitoring**](../wiki/monitoring)
-  * **server quick setup**
+  * [**server quick setup**](../wiki/quick-setup)
   * **server workspace**
   * **server security**
 * client
