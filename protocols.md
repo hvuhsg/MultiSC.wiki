@@ -61,3 +61,15 @@ class TestProtocol(Protocol):
             all_query.pop("Response")
             query.add_response(all_query)
 ```
+
+after you create the protocol you need to store it in MultiServer\protocols\protocols_objects
+to register the protocols to the protocol factory edit the protocols\protocols_groups\groups.py file
+and add it to group or create a new group
+
+```python
+#  base group of protocols
+base_group = Group("base_group", 0)
+base_group.add_protocol("UserProtocol", UserProtocol())
+base_group.add_protocol("CompanyProtocol", CompanyProtocol())
+# new protocol -> base_group.add_protocol("<protocol name>", protocol_object)
+```
